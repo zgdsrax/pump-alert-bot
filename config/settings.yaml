@@ -1,0 +1,33 @@
+# Pump Alert Bot Configuration
+
+# === SCORING THRESHOLDS ===
+scoring:
+  alert_threshold: 75  # Score out of 100 to trigger alert
+  min_price_change_7d: 200  # Minimum 7d change % to be considered
+  min_volume_usd: 10_000_000  # Minimum 24h volume in USD
+
+# === CIRCULATING SUPPLY THRESHOLDS ===
+supply:
+  very_low_threshold: 25  # % - high risk/potential
+  low_threshold: 30       # % - moderate risk
+  medium_threshold: 40    # % - lower potential
+
+# === SHORT SQUEEZE INDICATORS ===
+squeeze:
+  funding_rate_warning: 0.3   # % per 8h
+  funding_rate_danger: 0.5    # % per 8h
+  min_short_liquidation: 5_000_000  # $5M
+
+# === MONITOR SETTINGS ===
+monitor:
+  check_interval_minutes: 15
+  max_tokens_per_check: 50
+  cache_ttl_seconds: 60
+
+# === LOGGING ===
+logging:
+  level: INFO
+  format: "{time} | {level} | {message}"
+  rotation: "100 MB"
+  retention: "7 days"
+  path: "logs/bot.log"

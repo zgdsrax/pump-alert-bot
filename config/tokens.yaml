@@ -1,0 +1,31 @@
+# Token Watchlist
+# Add tokens to monitor here
+
+watchlist:
+  - id: "ravedao"
+    symbol: "RAVE"
+    name: "RaveDAO"
+    chain: "ethereum"
+    enabled: true
+  
+  # Default top tokens to scan
+  - id: "bitcoin"
+    symbol: "BTC"
+    name: "Bitcoin"
+    enabled: false  # Too high cap, skip for pump detection
+  
+  - id: "ethereum"
+    symbol: "ETH"
+    name: "Ethereum"
+    enabled: false
+  
+  - id: "solana"
+    symbol: "SOL"
+    name: "Solana"
+    enabled: false
+
+# Categories to auto-scan
+scan_categories:
+  - "high-volume"      # Top by volume
+  - "low-float"        # Circulating < 30%
+  - "recent-pumps"     # 7d change > 100%

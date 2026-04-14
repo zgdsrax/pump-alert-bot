@@ -1,0 +1,22 @@
+# Alert Channel Configuration
+# Add your webhook/bot tokens here
+
+# Telegram configuration
+telegram:
+  bot_token: ""      # Get from @BotFather on Telegram
+  chat_id: ""        # Your chat ID or channel ID
+  
+# Discord configuration  
+discord:
+  webhook_url: ""    # Create webhook in Discord channel
+
+# Alert thresholds
+alerts:
+  # Minimum pump score to trigger alert (0-100)
+  min_score: 75
+  
+  # Minimum 7d change % to be considered
+  min_7d_change: 200
+  
+  # Cooldown between alerts for same token (minutes)
+  cooldown_minutes: 60
